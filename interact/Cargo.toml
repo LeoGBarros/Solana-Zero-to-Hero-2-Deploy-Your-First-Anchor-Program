@@ -1,0 +1,19 @@
+[package]
+name = "interact"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "interact"
+path = "src/main.rs"
+
+[dependencies]
+counter = { path = "../counter/programs/counter", features = ["no-entrypoint"] }
+anchor-lang = "1.1.2"
+solana-client = "4"
+solana-keypair = "3"
+solana-signer = "3"
+solana-message = "4"
+solana-transaction = "4"
+solana-commitment-config = "3"
+solana-signature = "3"
